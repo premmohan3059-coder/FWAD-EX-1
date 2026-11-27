@@ -41,7 +41,13 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 PROGRAM:
 
+<img width="657" height="547" alt="image" src="https://github.com/user-attachments/assets/a20cd96d-1fbd-479d-9888-5eabf3bf296a" />
+
+
 OUTPUT:
+
+<img width="971" height="811" alt="Screenshot 2026-11-27 231922" src="https://github.com/user-attachments/assets/c311cb8a-f977-4051-ac58-65999f98391f" />
+
 
 RESULT:
 
